@@ -1,0 +1,10 @@
+{
+  "appId": "com.xionai.app",
+  "appName": "XionAI",
+  "webDir": "www",
+  "backgroundColor": "#070403",
+  "android": { "backgroundColor": "#070403", "allowMixedContent": false },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "backgroundColor": "#070403", "overlaysWebView": false }
+  }
+}
